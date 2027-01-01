@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 I’m a web designer with a passion for creating digital experiences that look good, feel intuitive, and serve a purpose. I enjoy experimenting with layouts, exploring visual styles, and turning creative ideas into functional websites.<br><br>My focus is on thoughtful design, clean aesthetics, and making every detail count. I'm constantly refining my skills and exploring new ways to bring ideas to the digital space.<br><br>**My Creative Toolkit:**<br><br>- WordPress & Elementor<br>- Wix<br>- Website Design<br>- UI Design<br>- HTML & CSS<br><br>**Currently exploring:** Better design practices, web development, and new creative possibilities.
 
 
